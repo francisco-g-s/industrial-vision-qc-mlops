@@ -1,0 +1,16 @@
+torch
+torchvision
+numpy
+scikit-learn
+pillow
+scipy
+pytest
+opencv-python
+requests
+matplotlib
+django
+djangorestframework
+celery
+redis
+psycopg[binary]
+django-cors-headers

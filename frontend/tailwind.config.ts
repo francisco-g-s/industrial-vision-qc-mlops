@@ -1,0 +1,43 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: {
+    extend: {
+      colors: {
+        background: "#0a0e17",
+        surface: "#0f131c",
+        "surface-dim": "#0f131c",
+        "surface-bright": "#353943",
+        "surface-container-lowest": "#0a0e17",
+        "surface-container-low": "#121724",
+        "surface-container": "#121826",
+        "surface-container-high": "#1b2234",
+        "surface-container-highest": "#242e44",
+        "surface-variant": "#31353f",
+        outline: "#869397",
+        "outline-variant": "#3d494c",
+        "outline-subtle": "#1e293b",
+        primary: "#4cd7f6",
+        "primary-container": "#06b6d4",
+        "on-primary": "#003640",
+        secondary: "#c0c1ff",
+        "secondary-container": "#3131c0",
+        tertiary: "#4edea3",
+        "tertiary-container": "#1bbd85",
+        error: "#ffb4ab",
+        "error-container": "#93000a",
+        "on-surface": "#dfe2ef",
+        "on-surface-variant": "#94a3b8",
+        "amber-accent": "#fbbf24",
+        "amber-container": "#451a03",
+      },
+      fontFamily: {
+        sans: ["Inter", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"],
+        "telemetry-num": ["JetBrains Mono", "monospace"],
+      },
+    },
+  },
+  plugins: [],
+};

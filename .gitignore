@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Datasets and generated artifacts
+data/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Django / Postgres local data
+*.sqlite3
+media/
+staticfiles/
+postgres_data/
